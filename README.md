@@ -12,7 +12,7 @@ PWM -
 MORE - 
 
 #3d design 
-So originally, when coming up with this project idea, I was actually going to outsource a pre-built robotic arm. The reason why I steered away from this is the experience aspect of the project. For reference, the 3D modeling of this project was the longest part of this project, but I am proud to say I used no AI for this at all (I could even make a sphere at the beginning of October).  I watched a video on Onshape (an online CAD software) of someone building a basic robotic arm, and it was history. I built the base the next day, and I started to imagine these parts in real life. It was long, but it was fun to explore a far different side of engineering, and I feel I have a solid grasp of 3D design. 
+So originally, when coming up with this project idea, I was actually going to outsource a pre-built robotic arm. The reason why I steered away from this is the experience aspect of the project. For reference, the 3D modeling of this project was the longest part of this project, but I am proud to say I used no AI for this at all.  I watched a video on Onshape (online CAD software) of someone building a basic robotic arm, and it changed everything. I built the base the next day, and I started to imagine these parts in real life. It was long, but it was fun to explore a far different side of engineering, and I feel I have a solid grasp of 3D design. 
 
 #computer vision
 
